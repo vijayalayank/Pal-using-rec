@@ -1,0 +1,12 @@
+def pal(txt,s,e):
+    if(s>=e):
+        return True
+    if txt[s]!=txt[e]:
+        return False
+    return pal(txt,s+1,e-1)
+    
+
+
+txt = "12121"
+
+print(pal(txt,0,len(txt)-1))
